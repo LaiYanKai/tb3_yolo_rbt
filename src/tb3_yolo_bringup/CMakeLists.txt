@@ -26,4 +26,11 @@ install(
   DESTINATION share/${PROJECT_NAME}/
 )
 
+######## Watchdog ########
+add_executable(tb3_yolo_watchdog src/tb3_yolo_watchdog.cpp)
+# target_include_directories(tb3_yolo_watchdog PUBLIC include)
+ament_target_dependencies(tb3_yolo_watchdog ${DEPENDENCIES})
+target_compile_features(tb3_yolo_watchdog PUBLIC c_std_99 cxx_std_17)  # Require C99 and C++17
+install(TARGETS tb3_yolo_watchdog DESTINATION lib/${PROJECT_NAME})
+
 ament_package()

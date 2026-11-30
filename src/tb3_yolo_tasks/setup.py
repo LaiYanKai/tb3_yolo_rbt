@@ -14,7 +14,7 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='lyk',
-    maintainer_email='laiyankai@gmail.com',
+    maintainer_email='lai.yankai@gmail.com',
     description='TODO: Package description',
     license='TODO: License declaration',
     entry_points={

@@ -118,4 +118,15 @@ def generate_launch_description():
     )
     ld.add_action(node_camera_ros)
 
+    
+    node_watchdog = Node(
+        package='tb3_yolo_bringup',
+        executable='tb3_yolo_watchdog',
+        parameters=[{
+            'period': 0.5,
+        }],
+        output='screen',
+    )
+    ld.add_action(node_watchdog)
+
     return ld
