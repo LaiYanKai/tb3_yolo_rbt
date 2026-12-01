@@ -112,7 +112,7 @@ def generate_launch_description():
             'height': 225, 
             'format': 'BGR888', 
             'sensor_mode': '2304:1296', 
-            'FrameDurationLimits': '[33333,33333]'
+            'FrameDurationLimits': [33333,33333]
         }],
         output='screen',
     )
