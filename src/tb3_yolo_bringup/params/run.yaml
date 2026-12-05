@@ -62,7 +62,7 @@ tb3_yolo_mapper:
     enable_topic_global_costmap: true # {bool}
     topic_global_costmap: "/custom_costmap"   #{string}
     circumscribed_radius: 0.08  # {double} [m]
-    inflation_radius: 0.2       # {double} [m]
+    inflation_radius: 0.3       # {double} [m]
     cost_exponent: 5.0          # {double}
     # filepath: "src/ee3305_bringup/maps/ee3305" # {string} this will be overridden by the launch file.
     

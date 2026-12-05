@@ -5,4 +5,4 @@ cd $WORKSPACE
 git fetch --all
 git reset --hard origin/main
 
-./bd.sh
+./clean_bd.sh
